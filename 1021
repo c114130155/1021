@@ -1,0 +1,11 @@
+```python
+fro, flask import flask #flask 是程式庫 open source
+ app = flask_namw_)
+
+@app.route(`/`)
+def hello():
+  return `hello,world!`
+
+if_name_==`_main_`:
+ app.run(host=`0.0.0.0`,port=5000)
+```
